@@ -406,25 +406,25 @@ footer .links { margin-left:auto; display:flex; gap:18px; flex-wrap:wrap; }
    (the files carry the version in their names, Placeholder-<v>.apk / Placeholder-Windows-<v>.zip, so a second download
    never turns into "Placeholder (1).apk"). */
 const SITE = {
-  version: "0.0.7 beta",
-  date: { ru: "26 ноября 2026", en: "November 26, 2026" },
+  version: "0.0.8 beta",
+  date: { ru: "30 ноября 2026", en: "November 30, 2026" },
   links: {
     // "" = the button says «Скоро» / "Soon" and is not clickable (no file in the release yet);
     // windows32 "" = no «Which Windows?» pop-up, the Windows button downloads the 64-bit file at once
-    windows:   "https://github.com/sprivolk/placeholder-shooter/releases/download/v0.0.7/Placeholder-Windows-0.0.7.zip",
-    windows32: "https://github.com/sprivolk/placeholder-shooter/releases/download/v0.0.7/Placeholder-Windows-x86-0.0.7.zip",
+    windows:   "https://github.com/sprivolk/placeholder-shooter/releases/download/v0.0.8/Placeholder-Windows-0.0.8.zip",
+    windows32: "https://github.com/sprivolk/placeholder-shooter/releases/download/v0.0.8/Placeholder-Windows-x86-0.0.8.zip",
     // The PC launcher's Setup (Launcher/, PlaceholderSetup.exe in every release): "" = the Windows button gives the zip.
     launcher:  "https://github.com/sprivolk/placeholder-shooter/releases/latest/download/PlaceholderSetup.exe",
-    android:   "https://github.com/sprivolk/placeholder-shooter/releases/download/v0.0.7/Placeholder-0.0.7.apk",
+    android:   "https://github.com/sprivolk/placeholder-shooter/releases/download/v0.0.8/Placeholder-0.0.8.apk",
     telegram:  "https://t.me/placeholder_shooter",
     bot:       "https://t.me/placeholder_donate_bot",
     // The master's LavaTop pay page, opened on «Просто поддержать» (cards of Russian banks, SBP, foreign cards, PayPal):
     // every «Поддержать» on the site leads there (the author, 2026-11-26). "" = the bot instead.
-    card:      "https://pay.placeholdershooter.com/?pack=donate",
+    card:      "https://pay.placeholdershooter.com/?pack=donate&from=site",
     privacy:   "privacy.html",
     terms:     "terms.html"
   },
-  sizes: { windows: ["ZIP", 247], windows32: ["ZIP", 231], android: ["APK", 280], launcher: ["EXE", 13] }   // [type, MB]
+  sizes: { windows: ["ZIP", 256], windows32: ["ZIP", 240], android: ["APK", 290], launcher: ["EXE", 13] }   // [type, MB]
 };
 
 /* English texts. The Russian ones are the page itself (read from it at load): a Russian edit is made in the HTML,
